@@ -62,8 +62,3 @@ Se a pasta `Cenas` não existir, use o menu **Lumi > 1 - Montar o jogo**. Para g
 | `Assets/Lumi/Editor` | Ferramenta que monta cenas, prefabs e animações |
 | `Assets/Lumi/Niveis` | Desenho das fases em texto |
 | `Assets/Lumi/Sprites`, `Audio`, `Fontes` | Arte, sons e fonte |
-
-## Créditos
-
-- Código, sprites, efeitos sonoros e músicas: criados para este projeto com apoio de inteligência artificial (Claude, da Anthropic).
-- Fonte: [Pixelify Sans](https://github.com/eifetx/Pixelify-Sans), licença SIL Open Font License 1.1.
