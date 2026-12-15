@@ -1,0 +1,22 @@
+# Pastas que a Unity recria sozinha
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+
+# Arquivos de editores de código
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# Sistema
+.DS_Store
+Thumbs.db

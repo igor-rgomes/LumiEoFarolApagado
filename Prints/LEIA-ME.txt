@@ -1,0 +1,1 @@
+Coloque aqui: menu.png, fase1.png, fase2.png e fase3.png (aperte F12 durante o jogo e renomeie).
